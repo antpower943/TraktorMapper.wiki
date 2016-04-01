@@ -3,7 +3,7 @@ Hello there, and welcome!
 This is a page that will contain more information about my very own TraktorMapper, (who is still in development for now).
 Any new features can be found here, as I add them.
 
-![](http://imgur.com/X6sCfHZ)
+<img src=http://i.imgur.com/X6sCfHZ.png>
 This is the main window of the mapper.
 
 
