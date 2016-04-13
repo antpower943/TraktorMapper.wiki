@@ -1,3 +1,6 @@
+The making of this page is still in progress, So it's not complete... yet.
+
+
 # The TSI-File Format Within Traktor Mapper
 
 Inside my TraktorMapper, the entire TSI is loaded in custom made classes.
